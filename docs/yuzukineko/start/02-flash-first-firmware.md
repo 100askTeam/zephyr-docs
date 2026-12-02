@@ -13,6 +13,7 @@ import FelModeGuide from '@site/src/components/FelModeGuide';
 
 1. **下载并安装 LYNX Imager**：前往 [LYNX Imager 发布页](https://github.com/dshanpi/lynx-imager/releases) 下载最新 Windows 安装程序（文件名类似 `LYNX-Imager_x.x.x_windows-x64-setup.exe`），双击按默认选项完成安装并启动。
 2. **下载体验固件**：下载轻量串口心跳固件 [`00_hello_f101-full.img`](https://dl.100ask.net/Hardware/MCU/AW-F101S3/firmware/00_hello_f101-full.img)，单板即可运行，用于验证烧录与串口日志畅通。
+3. 下载loader引导：必要下载：[f101s3-neko-loader-v1.img](https://dl.100ask.net/Hardware/MCU/AW-F101S3/firmware/f101s3-neko-loader-v1.img) 用于烧录固件引导。
 
 ## 第二步：用 LYNX Imager 装驱动并完成烧录
 
