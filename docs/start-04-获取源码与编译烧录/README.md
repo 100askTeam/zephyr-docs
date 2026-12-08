@@ -23,9 +23,17 @@ description: 下载并解压 HPM6E70 Zephyr 完整工程源码包，完成工具
 | `.venv/` | 随包命令行启动器（`python.exe`、`west.exe`），自动关联 `sdk/` 工具链 |
 | `.west/` | `west` 工作区配置，指向 `platform/west.yml` |
 | `applications/` | 17 个可独立编译运行的 Zephyr 示例源码（含 `blinky`、`hpm6e70_demo` 等） |
+| `hardware/` | **开发板原理图与外设模块资料**（核心板原理图、扩展底板原理图及配套模块手册） |
 | `platform/` | 本课程的板卡定义（Board）、设备树 Binding 与自研外设驱动 |
 | `sdk/` | 内置 Python、CMake、Ninja、Git、RISC-V 工具链、OpenOCD 与驱动安装脚本 |
 | `zephyr/`、`sdk_glue/`、`sdk_env/` | Zephyr v3.7.0 内核、HPMicro 适配层与 HPM SDK 源码 |
+
+:::tip[硬件原理图与外设资料获取位置]
+不需要额外单独查找原理图——**完整 PDF 原理图与传感器资料已随本工程包内置在 `hardware/` 目录中**：
+- **HPM6E70 核心板原理图**：`hardware\开发板\DshanMCU-HPM6E8Y_SCH_V1.pdf`（文件名沿用早期工程命名 `HPM6E8Y`，电路与当前 `HPM6E70` 核心板一致，芯片型号以实物丝印为准）
+- **扩展底板原理图**：`hardware\开发板\DshanMCU-F103_baseboard.pdf`（套件共用的 13 路外设扩展底板 `M1`–`M13`）
+- **配套外设模块资料**：`hardware\模块资料\`（含 0.96 寸 OLED 原理图与 SSD1306 手册、MPU6050 中英文手册与寄存器表、DHT11、HC-SR04、HS0038、W25Q64JV、RGB LED、旋转编码器、有源/无源蜂鸣器等 PDF）
+:::
 
 ## 第二步：用 VS Code 打开工程并检测工具链
 

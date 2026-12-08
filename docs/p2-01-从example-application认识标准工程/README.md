@@ -127,6 +127,7 @@ HPM6E70/
 │  ├─ dts/bindings/
 │  └─ include/dshan/
 ├─ applications/
+├─ hardware/              ← 开发板原理图与外设模块资料
 ├─ patches/               ← 对上游源码的下游修改
 ├─ sdk/                   ← 随包工具链
 ├─ sdk_glue/

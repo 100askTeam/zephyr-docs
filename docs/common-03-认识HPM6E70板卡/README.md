@@ -74,6 +74,19 @@ HPM6E70 属于 HPM6E00 系列。板上使用的完整型号是 `HPM6E70IGN1`：`
 
 JTAG 与 UART 是两条不同通道：JTAG 用来停止 CPU、烧录和调试，UART 用来输出运行日志。它们可以由同一块 DshanPI USBToolBox 调试器提供，但不能混为同一组信号。
 
+## 获取完整硬件原理图与外设资料
+
+核心板、扩展底板与配套外设模块的完整 PDF 原理图和数据手册都**已内置在课程完整工程包的 `hardware/` 目录中**（工程包下载与解压方法见 [获取源码与编译烧录](../start-04-获取源码与编译烧录/README.md#第一步下载并解压工程包)，百度网盘提取码 `kdqu`）：
+
+| 资料内容 | 工程内路径 | 说明 |
+| --- | --- | --- |
+| **HPM6E70 核心板原理图** | `hardware/开发板/DshanMCU-HPM6E8Y_SCH_V1.pdf` | 文件名沿用早期工程名称 `HPM6E8Y`，与当前板卡电路一致，芯片型号以实物丝印 `HPM6E70` 为准 |
+| **扩展底板原理图** | `hardware/开发板/DshanMCU-F103_baseboard.pdf` | 套件共用的 13 路外设扩展底板原理图，可核对 `M1`–`M13` 插座与核心板排针连接 |
+| **OLED 屏幕资料** | `hardware/模块资料/OLED/` | 含 `2_0.96OLED-IIC-原理图.pdf`、`SSD1306` 手册与 I2C 总线协议手册 |
+| **MPU6050 姿态模块资料** | `hardware/模块资料/MPU6050/` | 含 MPU-6000/6050 中英文数据手册与寄存器手册 |
+| **其他配套外设模块手册** | `hardware/模块资料/` | 含 `DHT11`、`HC-SR04`、`HS0038`、`LED_RGB`、`W25Q64JV`、旋转编码器、有源/无源蜂鸣器等 PDF |
+| **HPM6E00 芯片数据手册** | [HPM6E00DSV09.pdf（先楫官方）](https://www.hpmicro.com/Public/Uploads/uploadfile/files/20250110/HPM6E00DSV09.pdf) | 查阅芯片引脚复用功能、外设控制器规格与系列型号差异 |
+
 ## 本课得到的硬件记录
 
 后续创建 Board 时会使用下面这组已确认信息：

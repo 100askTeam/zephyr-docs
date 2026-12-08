@@ -25,6 +25,10 @@ import KitExplorer from '@site/src/components/KitExplorer';
 **M1（0.96 寸 OLED）与底板所有其他外设插座均无引脚冲突**：第 1 课插上点亮后即可**全程保留在底板上**，后续第 4～14 课的体验固件都会自动驱动该屏幕实时显示传感器数值、状态徽章与进度条（如果未插 M1 屏幕，固件也会自动平滑降级为仅串口输出，不会卡死）。另外，底板右下内圈预留的电机驱动接口未纳入一期 14 节体验。
 :::
 
+:::info[需要查阅核心板、底板原理图或模块数据手册？]
+核心板原理图（`hardware/开发板/DshanMCU-HPM6E8Y_SCH_V1.pdf`）、扩展底板原理图（`hardware/开发板/DshanMCU-F103_baseboard.pdf`）以及各传感器模块手册（`hardware/模块资料/`）均已打包在完整工程包内；详情见 [获取完整硬件原理图与外设资料](../common-03-认识HPM6E70板卡/README.md#获取完整硬件原理图与外设资料) 或前往 [获取源码与编译烧录](../start-04-获取源码与编译烧录/README.md#第一步下载并解压工程包) 下载工程包。
+:::
+
 ## 预编译体验固件下载（14 课汇总）
 
 下表列出全套 14 节快速体验所需的固件压缩包，也可一次性打包下载全套固件合集 [`00_hpm6e70_firmware_all.zip`](https://dl.100ask.net/Hardware/MCU/HPM6E70-ZEPHYR/firmware/00_hpm6e70_firmware_all.zip)（或打开[预编译固件下载目录](https://dl.100ask.net/Hardware/MCU/HPM6E70-ZEPHYR/firmware/)统一获取）；如果你希望查看源码并使用 `west build` / `west flash` 开发调试，可从右侧链接进入对应的二期开发章节。
