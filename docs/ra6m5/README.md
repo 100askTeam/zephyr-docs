@@ -16,8 +16,9 @@ import styles from './overview.module.css';
       <span className="course-hero__eyebrow">RA6M5 Zephyr 快速入门</span>
       <h1 id="ra6m5-course-title">从应用开发到设备驱动</h1>
       <p className="course-hero__lead">基于 DShanMCU RA6M5 开发板，一根 USB-C 线直连、工程内置全部工具链，从点亮板载 LED 逐步掌握 Zephyr 应用开发与自定义设备驱动。</p>
-      <div className="course-hero__actions">
+      <div className={`course-hero__actions ${styles.heroActions}`}>
         <Link className="course-button course-button--primary" to="/docs/ra6m5/preparation/project-and-board/">开始之前准备 →</Link>
+        <a className={`course-button ${styles.videoButton}`} href="https://video.100ask.net/p/t_pc/course_pc_detail/column/p_6b20fc48e4b0694c3566c2e5" target="_blank" rel="noopener noreferrer"><svg className={styles.playIcon} viewBox="0 0 16 16" aria-hidden="true"><path d="M5.25 3.65a.75.75 0 0 1 1.13-.65l6.5 4.35a.75.75 0 0 1 0 1.3l-6.5 4.35a.75.75 0 0 1-1.13-.65v-8.7Z" fill="currentColor" /></svg><span>配套视频教程</span><span aria-hidden="true">↗</span></a>
         <Link className="course-button course-button--text" to="/docs/ra6m5/application/example-application/">已完成准备，进入第 1 章</Link>
       </div>
       <div className="course-hero__facts" aria-label="课程特点">
@@ -81,10 +82,11 @@ import styles from './overview.module.css';
   </section>
 
   <section aria-labelledby="ra6m5-references">
-    <h2 id="ra6m5-references">工程参考</h2>
+    <h2 id="ra6m5-references">工程参考与视频</h2>
     <div className={styles.referenceLinks}>
       <Link to="/docs/ra6m5/reference/hardware/"><strong>RA6M5 芯片与硬件<span aria-hidden="true">→</span></strong><span>芯片规格、瑞萨官方框图与板载接口。</span></Link>
       <Link to="/docs/ra6m5/reference/examples/"><strong>配套示例详解<span aria-hidden="true">→</span></strong><span>按功能查看 9 个应用的用途、操作、运行结果与编译命令。</span></Link>
+      <a href="https://video.100ask.net/p/t_pc/course_pc_detail/column/p_6b20fc48e4b0694c3566c2e5" target="_blank" rel="noopener noreferrer"><strong>配套视频教程<span aria-hidden="true">↗</span></strong><span>结合实操录屏同步跟学，覆盖环境搭建、应用开发与驱动编写。</span></a>
     </div>
   </section>
 

@@ -23,6 +23,36 @@
   object-fit: contain;
 }
 
+.heroActions {
+  flex-wrap: wrap;
+  flex-wrap: balance;
+}
+
+.videoButton {
+  gap: 0.42rem;
+  min-block-size: 2.75rem;
+  padding-block: calc(0.65rem - 1px);
+  padding-inline: 1.05rem;
+  border: 1px solid rgba(23, 105, 170, 0.34);
+  border-radius: 0.68rem;
+  color: var(--ifm-color-primary);
+  background: rgba(23, 105, 170, 0.05);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.videoButton:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary-dark);
+  background: rgba(23, 105, 170, 0.11);
+}
+
+.playIcon {
+  display: block;
+  inline-size: 0.95rem;
+  block-size: 0.95rem;
+  flex: 0 0 auto;
+}
+
 .overview :global(.course-capabilities) p {
   margin: 0.55rem 0 0;
   color: var(--ifm-color-emphasis-700);
@@ -119,21 +149,27 @@
 
 .referenceLinks {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 1.2rem 0 2rem;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: 0.9rem;
+  margin-block: 1.2rem 2rem;
 }
 
 .referenceLinks > a {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  padding: 1.3rem 1rem;
+  padding-block: 1.2rem;
+  padding-inline: 1.15rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
 }
 
-.referenceLinks > a + a {
-  border-left: 1px solid var(--ifm-color-emphasis-200);
+.referenceLinks > a:hover {
+  border-color: var(--ifm-color-primary);
+  background: rgba(23, 105, 170, 0.04);
+  text-decoration: none;
 }
 
 .referenceLinks strong {
@@ -151,6 +187,22 @@
 .overview a:focus-visible {
   outline: 3px solid var(--ifm-color-primary);
   outline-offset: 4px;
+}
+
+:global([data-theme='dark']) .videoButton {
+  border-color: rgba(105, 183, 240, 0.4);
+  color: var(--ifm-color-primary-light);
+  background: rgba(105, 183, 240, 0.1);
+}
+
+:global([data-theme='dark']) .videoButton:hover {
+  border-color: var(--ifm-color-primary-light);
+  color: var(--ifm-color-primary-lightest);
+  background: rgba(105, 183, 240, 0.18);
+}
+
+:global([data-theme='dark']) .referenceLinks > a:hover {
+  background: rgba(105, 183, 240, 0.08);
 }
 
 :global([data-theme='dark']) .overview :global(.course-button--primary) {
@@ -203,15 +255,6 @@
 }
 
 @media (max-width: 720px) {
-  .referenceLinks {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .referenceLinks > a + a {
-    border-left: 0;
-    border-top: 1px solid var(--ifm-color-emphasis-200);
-  }
-
   .stage {
     grid-template-columns: 2rem minmax(0, 1fr);
     gap: 0.65rem 0.85rem;
