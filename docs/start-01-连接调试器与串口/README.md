@@ -7,7 +7,7 @@ import HardwareWiringGuide from '@site/src/components/HardwareWiringGuide';
 
 # 连接调试器与串口
 
-准备好 **HPM6E70 核心板**、**DshanPI USBToolBox 调试器**、**7-Pin 白色烧录线** 和 **USB-C 串口分线器**，按下面两步顺序依次接完即可（这一步不用插扩展底板）。
+准备好 **HPM6E70 核心板**、**DshanPI USBToolBox 调试器**、**7-Pin 白色烧录线** 和 **USB-C 串口分线器**，按下面两步顺序依次接完即可（这一步不用插扩展底板）。如需结合视频同步操作，可打开 [配套视频教程](https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314) 对照学习。
 
 :::caution[接线前先断电]
 插拔线之前务必先拔掉核心板和调试器的 USB 电源；**不要把两头的 `3.3V` 或 `5V` 电源线连在一起**。

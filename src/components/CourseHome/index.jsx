@@ -85,6 +85,18 @@ export default function CourseHome() {
             <Link className={styles.btnSecondary} to="/docs/p1-01-OLED双色屏显示/">
               快速体验外设
             </Link>
+            <a
+              className={styles.btnGhost}
+              href="https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg className={styles.playIcon} viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M5.25 3.65a.75.75 0 0 1 1.13-.65l6.5 4.35a.75.75 0 0 1 0 1.3l-6.5 4.35a.75.75 0 0 1-1.13-.65v-8.7Z" fill="currentColor" />
+              </svg>
+              <span>配套视频教程</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
 
           <div className={styles.heroStats} aria-label="课程概览数据">

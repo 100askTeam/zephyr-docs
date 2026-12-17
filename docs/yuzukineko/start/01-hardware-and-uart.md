@@ -7,7 +7,7 @@ import HardwareWiringGuide from '@site/src/components/HardwareWiringGuide';
 
 # 连接开发板与串口
 
-准备好 **YuzukiNeko**、**USB-C 串口分线器**、**USB-C 数据线** 和一个 **3.3 V USB 转串口模块**，按下面三步接好即可。
+准备好 **YuzukiNeko**、**USB-C 串口分线器**、**USB-C 数据线** 和一个 **3.3 V USB 转串口模块**，按下面三步接好即可。如需结合视频同步操作，可打开 [配套视频教程](https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314) 对照学习。
 
 :::caution[接线前先断电]
 插拔线前请先断开所有 USB 供电；仅连接 TX、RX、GND 三根线，**不要连接 3.3V 或 5V 电源线**。

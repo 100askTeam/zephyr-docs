@@ -118,6 +118,7 @@
 .heroActions {
   display: flex;
   flex-wrap: wrap;
+  flex-wrap: balance;
   align-items: center;
   gap: 0.7rem;
   margin-top: 1.45rem;
@@ -206,6 +207,13 @@
 :global([data-theme='dark']) .btnGhost:hover {
   background: rgba(105, 183, 240, 0.12);
   color: #95cdf7;
+}
+
+.playIcon {
+  display: block;
+  inline-size: 0.95rem;
+  block-size: 0.95rem;
+  flex: 0 0 auto;
 }
 
 .heroStats {

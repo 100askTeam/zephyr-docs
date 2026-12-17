@@ -85,11 +85,15 @@ export default function YuzukiNekoHome() {
             </Link>
             <a
               className={styles.btnGhost}
-              href="https://yuzukihd.github.io/YuzukiNeko/zh"
+              href="https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314"
               target="_blank"
               rel="noopener noreferrer"
             >
-              原文档站 ↗
+              <svg className={styles.playIcon} viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M5.25 3.65a.75.75 0 0 1 1.13-.65l6.5 4.35a.75.75 0 0 1 0 1.3l-6.5 4.35a.75.75 0 0 1-1.13-.65v-8.7Z" fill="currentColor" />
+              </svg>
+              <span>配套视频教程</span>
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
 

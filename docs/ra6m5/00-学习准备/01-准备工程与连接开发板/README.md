@@ -7,7 +7,7 @@ slug: /ra6m5/preparation/project-and-board/
 
 # 连接开发板
 
-**DShanMCU RA6M5** 开发板已经板载了 WCH-Link 调试器、LED、按键和 EEPROM，不需要外接调试器，也不用插任何杜邦线——准备**开发板**和**一根支持数据传输的 USB Type-C 线**，按下面两步完成连接与串口确认即可。如需结合视频同步操作，可打开 [配套视频教程](https://video.100ask.net/p/t_pc/course_pc_detail/column/p_6b20fc48e4b0694c3566c2e5) 对照学习。
+**DShanMCU RA6M5** 开发板已经板载了 WCH-Link 调试器、LED、按键和 EEPROM，不需要外接调试器，也不用插任何杜邦线——准备**开发板**和**一根支持数据传输的 USB Type-C 线**，按下面两步完成连接与串口确认即可。如需结合视频同步操作，可打开 [配套视频教程](https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314) 对照学习。
 
 ## 第一步：用一根 Type-C 线连接 Debug 口
 

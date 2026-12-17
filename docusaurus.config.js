@@ -45,6 +45,7 @@ const config = {
           {type: 'docSidebar', sidebarId: 'tutorialSidebar', label: 'HPM6E70 Zephyr 教程', position: 'left'},
           {type: 'docSidebar', sidebarId: 'ra6m5Sidebar', label: 'RA6M5 Zephyr 快速入门', position: 'left'},
           {type: 'docSidebar', sidebarId: 'yuzukiNekoSidebar', label: 'YuzukiNeko Zephyr 教程', position: 'left'},
+          {href: 'https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314', label: '配套视频教程', position: 'right'},
           {href: 'https://github.com/100askTeam/zephyr-docs', label: 'GitHub', position: 'right'},
         ],
       },

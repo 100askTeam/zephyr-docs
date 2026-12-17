@@ -7,7 +7,7 @@ const sidebars = {
     {
       type: 'link',
       label: '配套视频教程',
-      href: 'https://video.100ask.net/p/t_pc/course_pc_detail/column/p_6b20fc48e4b0694c3566c2e5',
+      href: 'https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314',
     },
   ],
   yuzukiNekoSidebar: [
@@ -195,6 +195,11 @@ const sidebars = {
         {type: 'doc', id: 'yuzukineko/boot/flash-layout', label: 'Flash 布局与进阶调试'},
         {type: 'doc', id: 'yuzukineko/hardware/download', label: '原理图与资料下载'},
       ],
+    },
+    {
+      type: 'link',
+      label: '配套视频教程',
+      href: 'https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314',
     },
   ],
   tutorialSidebar: [
@@ -535,6 +540,11 @@ const sidebars = {
           ],
         },
       ],
+    },
+    {
+      type: 'link',
+      label: '配套视频教程',
+      href: 'https://video.100ask.net/p/t_pc/course_pc_detail/big_column/p_6b20fc14e4b0694c5c28d314',
     },
   ],
 };
